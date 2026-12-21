@@ -3,12 +3,12 @@ import sbt._
 object Dependencies {
   private lazy val circeVersion = "0.14.17"
   private lazy val softWareMillVersion = "3.11.0"
-  private lazy val keycloakVersion = "26.8.2"
+  private lazy val keycloakVersion = "26.8.3"
   
   lazy val scalaTest = "org.scalatest" %% "scalatest" % "3.2.20"
   lazy val keycloakAdapterCore  = "org.keycloak" % "keycloak-adapter-core" % "25.0.3"
   lazy val keycloakCore = "org.keycloak" % "keycloak-core" % keycloakVersion
-  lazy val logger = "com.typesafe.scala-logging" %% "scala-logging" % "3.9.6"
+  lazy val logger = "com.typesafe.scala-logging" %% "scala-logging" % "4.0.0"
   lazy val httpComponents = "org.apache.httpcomponents" % "httpclient" % "4.5.14"
   lazy val jbossLogging = "org.jboss.logging" % "jboss-logging" % "3.6.3.Final"
   lazy val keycloakMock = "com.tngtech.keycloakmock" % "mock" % "0.22.0"
