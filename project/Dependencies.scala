@@ -2,7 +2,7 @@ import sbt._
 
 object Dependencies {
   private lazy val circeVersion = "0.14.17"
-  private lazy val softWareMillVersion = "3.11.0"
+  private lazy val softWareMillVersion = "3.11.1"
   private lazy val keycloakVersion = "26.8.3"
   
   lazy val scalaTest = "org.scalatest" %% "scalatest" % "3.2.20"
